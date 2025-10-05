@@ -1,16 +1,14 @@
 # 🍽️ Project Name  
-**MEALPAL**
+MEALPAL
 
----
 
 # 🌟 Slogan  
-**Eat smart. Plan better. Live healthier.**
+Eat smart. Plan better. Live healthier.**
 
----
 
 # 🎯 Purpose & Goals  
 
-MealPal hướng đến việc trở thành **giải pháp toàn diện** cho người dùng trong việc quản lý bữa ăn và dinh dưỡng, với các mục tiêu cụ thể:
+MealPal hướng đến việc trở thành giải pháp toàn diện cho người dùng trong việc quản lý bữa ăn và dinh dưỡng, với các mục tiêu cụ thể:
 
 ## 1. Tích hợp toàn diện  
 Kết hợp đầy đủ 4 nhu cầu trong một ứng dụng duy nhất:  
