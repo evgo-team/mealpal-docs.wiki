@@ -10,10 +10,10 @@ Wiki này lưu trữ toàn bộ thông tin về nghiên cứu, thiết kế và 
 - [MVP Features](./MVP-Features)
 - [User Flows](./User-Flows)
 
-## Project Name  
+## 🍽️ Project Name  
 MEALPAL
 
-## Slogan  
+## 🌟 Slogan  
 Eat smart. Plan better. Live healthier.
 
 ## 🎯Mục tiêu
