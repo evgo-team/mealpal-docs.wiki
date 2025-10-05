@@ -2,7 +2,7 @@
 MEALPAL
 
 # Slogan  
-Eat smart. Plan better. Live healthier.**
+Eat smart. Plan better. Live healthier.
 
 # Purpose & Goals  
 
