@@ -79,11 +79,6 @@ quadrantChart
     quadrant-3 "Low Impact, Low Effort"
     quadrant-4 "Low Impact, High Effort"
 
-    quadrant-1-color #A3E635  %% xanh lá (MVP)
-    quadrant-2-color #FACC15  %% vàng
-    quadrant-3-color #E5E7EB  %% xám
-    quadrant-4-color #FB923C  %% cam
-
     "1. Quản lý công thức": [0.3, 0.9]
     "2. Lên kế hoạch": [0.45, 0.85]
     "3. Nguyên liệu cần mua": [0.3, 0.75]
