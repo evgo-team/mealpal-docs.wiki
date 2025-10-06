@@ -2,7 +2,7 @@
 
 ## 1. Quản lý công thức cá nhân & hệ thống
 - Nền tảng của mọi chức năng khác: muốn lên thực đơn, theo dõi dinh dưỡng hay lập danh sách mua sắm thì phải có công thức trước.  
-- Người dùng cần nơi để lưu trữ công thức yêu thích, đồng thời tiếp cận công thức do hệ thống cung cấp.  
+- Người dùng cần nơi để lưu trữ công thức, đồng thời tiếp cận công thức do hệ thống cung cấp.  
 
 Khảo sát: 
 - Mạng xã hội (44,4%) là nguồn phổ biến nhất để tìm công thức.  
@@ -14,7 +14,7 @@ Thông tin 3 yếu tố quan trọng nhất trong một công thức nấu ăn c
 - Thời gian/độ khó (61,1%)  
 - Thông tin dinh dưỡng (59,3%)  
 
-Effort: Vừa → CRUD công thức cơ bản, nhập thủ công, chèn link hoặc lưu công thức công khai trong app.  
+Effort: Vừa → CRUD công thức, nhập thủ công, chèn link hoặc lưu công thức công khai trong app.  
 
 ## 2. Lên kế hoạch món ăn theo ngày/tuần 
 - Pain point số 1: “Hôm nay ăn gì?”  
@@ -36,7 +36,7 @@ Khó khăn:
 
 Effort: Vừa → cơ chế chọn món, thêm/sửa thủ công hoặc đề xuất món ăn, hiển thị theo lịch ngày/tuần.  
 
-## 3. Danh sách nguyên liệu cần mua (Shopping List)
+## 3. Danh sách nguyên liệu cần mua
 - Điểm khác biệt lớn so với các app quốc tế.  
 - Người Việt thường đi chợ 2–3 lần/tuần.  
 
