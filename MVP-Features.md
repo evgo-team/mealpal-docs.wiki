@@ -78,6 +78,7 @@ Effort: Vừa → mapping dinh dưỡng từ công thức sang bảng calo/ngày
   - Quản lý nguyên liệu trong gia đình.  
   - Cá nhân hóa sâu hơn & gợi ý thông minh.  
 
+```mermaid
 quadrantChart
     title Impact–Effort Matrix (MVP Features)
     x-axis "Effort → Low" --> "High"
