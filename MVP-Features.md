@@ -77,3 +77,17 @@ Effort: Vừa → mapping dinh dưỡng từ công thức sang bảng calo/ngày
   - Công thức yêu thích được tái sử dụng rộng rãi.  
   - Quản lý nguyên liệu trong gia đình.  
   - Cá nhân hóa sâu hơn & gợi ý thông minh.  
+
+quadrantChart
+    title Impact–Effort Matrix (MVP Features)
+    x-axis "Effort → Low" --> "High"
+    y-axis "Impact → Low" --> "High"
+    quadrant-1 "High Impact\nLow Effort (MVP)"
+    quadrant-2 "High Impact\nHigh Effort"
+    quadrant-3 "Low Impact\nLow Effort"
+    quadrant-4 "Low Impact\nHigh Effort"
+
+    "1. Quản lý công thức cá nhân & hệ thống": [0.3, 0.8]
+    "2. Lên kế hoạch món ăn theo ngày/tuần": [0.6, 0.9]
+    "3. Danh sách nguyên liệu cần mua (Shopping List)": [0.4, 0.7]
+    "4. Theo dõi năng lượng tiêu thụ trong ngày": [0.7, 0.8]
