@@ -88,7 +88,7 @@ quadrantChart
     quadrant-3 "Low Impact\nLow Effort"
     quadrant-4 "Low Impact\nHigh Effort"
 
-    "1. Quản lý công thức cá nhân & hệ thống": [0.3, 0.8]
-    "2. Lên kế hoạch món ăn theo ngày/tuần": [0.6, 0.9]
-    "3. Danh sách nguyên liệu cần mua (Shopping List)": [0.4, 0.7]
-    "4. Theo dõi năng lượng tiêu thụ trong ngày": [0.7, 0.8]
+    "1. Quản lý công thức": [0.3, 0.8]
+    "2. Lên kế hoạch": [0.6, 0.9]
+    "3. Nguyên liệu cần mua": [0.4, 0.7]
+    "4. Theo dõi năng lượng": [0.7, 0.8]
