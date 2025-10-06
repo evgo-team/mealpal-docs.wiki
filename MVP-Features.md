@@ -83,10 +83,10 @@ quadrantChart
     title Impact–Effort Matrix (MVP Features)
     x-axis "Effort → Low" --> "High"
     y-axis "Impact → Low" --> "High"
-    quadrant-1 "High Impact\nLow Effort (MVP)"
-    quadrant-2 "High Impact\nHigh Effort"
-    quadrant-3 "Low Impact\nLow Effort"
-    quadrant-4 "Low Impact\nHigh Effort"
+    quadrant-1 "High Impact<br>Low Effort (MVP)"
+    quadrant-2 "High Impact<br>High Effort"
+    quadrant-3 "Low Impact<br>Low Effort"
+    quadrant-4 "Low Impact<br>High Effort"
 
     "1. Quản lý công thức": [0.3, 0.8]
     "2. Lên kế hoạch": [0.6, 0.9]
