@@ -85,7 +85,7 @@ quadrantChart
     "4. Theo dõi năng lượng": [0.25, 0.8]
     "5. Thực phẩm yêu thích": [0.3, 0.45]
     "6. Quản lí thực phẩm": [0.6, 0.6]
-
+```
 
 ## Giải thích vị trí
 - 1. Quản lý công thức → Impact rất cao, Effort thấp → nền tảng, cần làm đầu tiên (MVP).  
