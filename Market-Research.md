@@ -95,7 +95,7 @@ Tính năng | MyFitnessPal | Lifesum | Mealime | PlateJoy | Eatr | MealPal (Mụ
 Lập kế hoạch bữa ăn (Meal Plan) | Hạn chế (chỉ có ở bản Premium) | Có (Chế độ ăn đa dạng, 7–21 ngày) | Mạnh (Tự động, nhanh, dễ dùng) | Rất mạnh (Cá nhân hóa sâu, theo khẩu vị & sức khỏe) | Mạnh (AI-driven suggestions) | Rất mạnh (Tự động & linh hoạt, tùy chỉnh theo nguyên liệu sẵn có)
 Theo dõi dinh dưỡng (Nutrition Tracking) | Rất mạnh (CSDL thực phẩm lớn nhất, macro/micro chi tiết) | Mạnh (Tập trung vào “Food Quality” & mục tiêu sức khỏe) | Hạn chế (thông tin dinh dưỡng cơ bản, Pro mới có chi tiết) | Mạnh (Theo dõi dinh dưỡng và chế độ ăn phù hợp mục tiêu) | Mạnh (AI Scanner, tracking tự động cơ bản) | Rất mạnh (Tự động tính Calo/Macro từ công thức & khẩu phần)
 Quản lý pantry / nguyên liệu sẵn có | Không có | Không có | Không có | Có (nhưng hạn chế, vòng kín theo meal plan) | Có (Gợi ý dựa trên AI) | Cốt lõi (Quản lý tồn kho, cảnh báo nguyên liệu gần hết, lọc công thức linh hoạt)
-Danh sách mua sắm tự động (Shopping List) | Có (cơ bản, không gắn liền meal plan) | Có (theo meal plan, cơ bản) | Có (Tự động, tích hợp giao hàng – Kroger, Instacart...) | Có (theo meal plan, tùy chỉnh) | Có (Tự động, AI gợi ý) | Cốt lõi (Tự động, có thể chỉnh sửa và xuất PDF linh hoạt)
+Danh sách mua sắm tự động (Shopping List) | Có (cơ bản, không gắn liền meal plan) | Có (theo meal plan, cơ bản) | Có (Tự động, tích hợp giao hàng – Kroger, Instacart...) | Có (theo meal plan, tùy chỉnh) | Có nhưng còn mơ hồ và nhiều hạn chế | Cốt lõi (Tự động, có thể chỉnh sửa và xuất PDF linh hoạt)
 
 <hr>
 <h2>3. Khoảng Trống Thị Trường &amp; Cơ Hội</h2>
@@ -113,24 +113,32 @@ Danh sách mua sắm tự động (Shopping List) | Có (cơ bản, không gắn
   </li>
 </ul>
 
-<p><strong>Khoảng trống 2: Lọc công thức theo nguyên liệu đang có</strong></p>
+<h3><strong>Khoảng trống 2: Theo dõi dinh dưỡng tự động (Automated Nutrition Tracking)</strong></h3>
 <ul>
-<li><strong>Hiện trạng:</strong> KHÔNG có ứng dụng nào ưu tiên tính năng này</li>
-<li><strong>Nhu cầu thị trường:</strong> Người dùng thường có nguyên liệu ở nhà nhưng không biết nấu gì, dẫn đến lãng phí và mua sắm không cần thiết</li>
-<li><strong>Cơ hội:</strong> Đây là tính năng độc đáo nhất của MealPal</li>
+  <li><strong>Hiện trạng:</strong> Các ứng dụng như MyFitnessPal và Lifesum mạnh về tính năng theo dõi dinh dưỡng, nhưng vẫn yêu cầu người dùng <em>nhập thủ công từng món ăn</em> hoặc <em>scan mã thực phẩm</em>. Quá trình này tốn thời gian và dễ khiến người dùng bỏ dở.</li>
+  <li><strong>Nhu cầu thị trường:</strong> Kết quả khảo sát cho thấy <strong>gần 70% người dùng từng thử theo dõi calo nhưng bỏ dở</strong> vì việc nhập liệu thủ công quá phức tạp. Họ cần một cách theo dõi nhẹ nhàng, tự động hơn.</li>
+  <li><strong>Cơ hội:</strong> <strong>MealPal</strong> sẽ tự động tính toán thông tin dinh dưỡng (calo, protein, fat, carbs) dựa trên:
+    <ul>
+      <li>Công thức đã chọn và khẩu phần người dùng.</li>
+      <li>Dữ liệu thành phần nguyên liệu có sẵn trong hệ thống.</li>
+      <li>Tự động tổng hợp báo cáo dinh dưỡng theo ngày/tuần mà không cần nhập thủ công.</li>
+    </ul>
+  </li>
 </ul>
-<p><strong>Khoảng trống 3: Chia sẻ công thức cộng đồng có kiểm duyệt</strong></p>
+
+<h3><strong>Khoảng trống 3: Tích hợp Meal Plan – Shopping List chưa liền mạch</strong></h3>
 <ul>
-<li><strong>Hiện trạng:</strong> Các app hoặc không có tính năng cộng đồng, hoặc thiếu kiểm duyệt chất lượng</li>
-<li><strong>Nhu cầu thị trường:</strong> Người dùng muốn công thức đa dạng từ người thật nhưng cần đảm bảo chất lượng</li>
-<li><strong>Cơ hội:</strong> Hệ thống admin duyệt giúp cân bằng giữa đa dạng và chất lượng</li>
+  <li><strong>Hiện trạng:</strong> Dù hầu hết ứng dụng (Mealime, Lifesum, PlateJoy) đều có danh sách mua sắm (Shopping List), nhưng các danh sách này <em>chưa tự động đồng bộ hoàn toàn với Meal Plan</em> và <em>khó chỉnh sửa linh hoạt</em>.</li>
+  <li><strong>Nhu cầu thị trường:</strong> Người dùng cần công cụ giúp họ <em>lên kế hoạch bữa ăn → tự động sinh danh sách mua sắm → tùy chỉnh dễ dàng</em>. Khảo sát nhóm cho thấy **75,9% người dùng ưu tiên khả năng chỉnh sửa shopping list theo nhu cầu**.</li>
+  <li><strong>Cơ hội:</strong> <strong>MealPal</strong> cung cấp danh sách mua sắm thông minh:
+    <ul>
+      <li>Tự động sinh từ kế hoạch bữa ăn (Meal Plan).</li>
+      <li>Cho phép người dùng thêm/bớt nguyên liệu tùy ý.</li>
+      <li>Phân nhóm theo khu vực siêu thị, hỗ trợ xuất PDF hoặc liên kết giao hàng.</li>
+    </ul>
+  </li>
 </ul>
-<p><strong>Khoảng trống 4: Xuất PDF shopping list</strong></p>
-<ul>
-<li><strong>Hiện trạng:</strong> Hầu hết app không có hoặc chỉ ở bản Premium</li>
-<li><strong>Nhu cầu thị trường:</strong> Người dùng muốn in hoặc chia sẻ danh sách mua sắm</li>
-<li><strong>Cơ hội:</strong> Tính năng xuất PDF miễn phí tăng tính tiện dụng</li>
-</ul>
+
 <h3>3.2 Điểm Khác Biệt Của MealPal</h3>
 <p><strong>Giá trị cốt lõi:</strong></p>
 <blockquote>
@@ -171,36 +179,34 @@ Danh sách mua sắm tự động (Shopping List) | Có (cơ bản, không gắn
 </ol>
 <hr>
 <h2>4. Kết Luận</h2>
-<p>Thị trường meal planning và nutrition tracking đã khá phát triển với nhiều đối thủ mạnh, nhưng vẫn còn <strong>những khoảng trống quan trọng</strong>:</p>
+<p>Thị trường meal planning và nutrition tracking đã khá phát triển với nhiều đối thủ mạnh, nhưng vẫn còn <strong>những khoảng trống quan trọng</strong>. Qua quá trình nghiên cứu thị trường và khảo sát người dùng, nhóm nhận thấy rằng các ứng dụng hiện có như 
+<em>MyFitnessPal</em>, <em>Lifesum</em>, <em>Mealime</em>, <em>PlateJoy</em> hay <em>Eatr</em> đều tập trung vào 
+một phần riêng lẻ của vòng đời bữa ăn — chẳng hạn như theo dõi dinh dưỡng, lên kế hoạch thực đơn, hoặc gợi ý công thức — 
+nhưng chưa có nền tảng nào kết nối toàn bộ trải nghiệm này trong một hệ thống thống nhất.
+</p>
+
+<p>
+<em>MealPal</em> ra đời nhằm giải quyết chính khoảng trống đó: 
+một ứng dụng <strong>“All-in-one cho bữa ăn hằng ngày”</strong>, 
+kết hợp toàn bộ chu trình từ <strong>Meal Planning → Shopping → Cooking → Nutrition → Pantry Management</strong>.
+</p>
+
+<h3><strong>💡 Giá trị khác biệt của MealPal</strong></h3>
 <ul>
-<li>❌ Không app nào ưu tiên việc nấu ăn với nguyên liệu có sẵn</li>
-<li>❌ Quản lý pantry bị bỏ quên (chỉ 1 app có, còn Premium-only)</li>
-<li>❌ Thiếu cộng đồng chia sẻ công thức có kiểm duyệt chất lượng</li>
-<li>❌ Xuất PDF shopping list bị giới hạn</li>
+  <li><strong>Tự động & Liền mạch:</strong> MealPal tự động sinh kế hoạch bữa ăn, danh sách mua sắm, và thông tin dinh dưỡng mà người dùng không cần nhập thủ công.</li>
+  <li><strong>Giảm lãng phí & Tiết kiệm chi phí:</strong> Nhờ tính năng quản lý nguyên liệu (Pantry Management), ứng dụng giúp tận dụng tối đa thực phẩm sẵn có, giảm bỏ phí và chi tiêu không cần thiết.</li>
+  <li><strong>Cá nhân hóa thông minh:</strong> AI của MealPal học từ sở thích, thói quen và mục tiêu sức khỏe để gợi ý món ăn phù hợp từng người dùng.</li>
+  <li><strong>Trải nghiệm toàn diện:</strong> Người dùng có thể quản lý mọi khía cạnh của việc ăn uống trong một ứng dụng duy nhất – đơn giản, trực quan, và hiệu quả.</li>
+  <li><strong>Tiếp cận dễ dàng:</strong> Các tính năng cốt lõi được cung cấp miễn phí, tạo rào cản thấp cho người mới bắt đầu sử dụng.</li>
 </ul>
-<p><strong>MealPal có cơ hội rõ ràng để tạo sự khác biệt</strong> bằng cách:</p>
-<ol>
-<li>✅ <strong>Quản lý pantry miễn phí</strong> - Tính năng cốt lõi, không phải Premium</li>
-<li>✅ <strong>Lọc công thức theo nguyên liệu đang có</strong> - Tính năng độc nhất</li>
-<li>✅ <strong>Cộng đồng chia sẻ có kiểm duyệt</strong> - Đa dạng nhưng đảm bảo chất lượng</li>
-<li>✅ <strong>Xuất PDF shopping list</strong> - Tiện lợi và thực tế</li>
-</ol>
-<p><strong>Định vị thị trường:</strong></p>
-<ul>
-<li>Phục vụ nhóm người dùng chưa được đáp ứng: những người muốn nấu ăn hiệu quả với nguyên liệu sẵn có thay vì liên tục mua nguyên liệu mới</li>
-<li>Giải quyết vấn đề lãng phí thực phẩm và tiết kiệm chi phí - vấn đề ngày càng được quan tâm</li>
-<li>Kết hợp tính năng tự động hóa thông minh với quyền kiểm soát của người dùng</li>
-</ul>
-<p><strong>Yếu tố thành công của MealPal:</strong></p>
-<ol>
-<li>Làm cho quản lý pantry trở nên dễ dàng và trực quan</li>
-<li>Xây dựng thuật toán lọc công thức thông minh</li>
-<li>Phát triển cộng đồng tích cực với nội dung chất lượng</li>
-<li>Duy trì giao diện đơn giản, dễ sử dụng</li>
-<li>Thực hiện lời hứa về giảm lãng phí và tiết kiệm tiền</li>
-</ol></body></html><!--EndFragment-->
+
+<p>
+Với định hướng đó, <strong>MealPal</strong> không chỉ là một ứng dụng hỗ trợ nấu ăn, 
+mà là một <em>trợ lý cá nhân hóa cho bữa ăn hằng ngày</em> — giúp người dùng 
+ăn uống lành mạnh hơn, tiết kiệm thời gian và giảm lãng phí thực phẩm.
+</p>
+</body></html><!--EndFragment-->
 </body>
 </html>
-***
 
 ***
