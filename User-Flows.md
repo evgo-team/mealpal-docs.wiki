@@ -92,9 +92,8 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 
 ## 🖼️Sơ đồ luồng
 
-
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b976da0e-f38f-4e76-966f-8106f4c70b43"
+  <img src="https://github.com/user-attachments/assets/bfda9e04-74a4-4533-8429-9fc1e33a7051""
        alt="Shopping List Flow"
        width="800"
        style="border-radius:12px; display:block; margin:auto;"/>
@@ -105,10 +104,10 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 
 ## 🧩Mô tả luồng
 
-**a. Bắt đầu Đăng nhập và Điều hướng**
+**a. Bắt đầu đăng nhập/đăng ký**
 
-* Người dùng bắt đầu bằng cách mở ứng dụng và tiến hành đăng nhập/đăng ký.
-* Sau khi hoàn tất, hệ thống sẽ chuyển đến màn hình chính (Home Screen).
+* Người dùng mở ứng dụng và đăng nhập/đăng ký.
+* Nếu đã đăng nhập trước đó, hệ thống tự động chuyển đến màn hình chính (Home Screen).
 
 **b. Truy cập Tính năng Theo dõi Dinh dưỡng**
 
@@ -124,11 +123,13 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 * Nếu không (No): Người dùng chọn xem kết quả dinh dưỡng theo ngày/tuần.
 
 **e. Lưu Lịch sử và Xem Kết quả**
+
 * Sau bước tính toán/xác nhận khẩu phần, hệ thống sẽ lưu lịch sử và cập nhật biểu đồ tuần.
 * Người dùng có thể xem kết quả theo dõi đã được tính toán.
 * Cuối cùng, hệ thống đánh giá và đưa ra các đề xuất về lượng calo và macro (Protein / Carb / Fat) phù hợp.
 
 **f. Kết thúc luồng**
-* Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất.
+
+Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất.
 
 
