@@ -6,12 +6,12 @@ Mục tiêu của các user flows là giúp nhóm phát triển:
 * Phát hiện sớm các bước có thể gây gián đoạn hoặc dư thừa thao tác.
 * Từ đó, tối ưu hóa trải nghiệm người dùng (UX) và đảm bảo logic vận hành nhất quán với backend workflows đã định nghĩa trong tài liệu kỹ thuật.
 
-## 1. User Flow: Lên kế hoạch bữa ăn (meal planning)
-### 🎯Mục tiêu
+# 1. User Flow: Lên kế hoạch bữa ăn (meal planning)
+## 🎯Mục tiêu
 Giúp người dùng tạo, xem và quản lý kế hoạch bữa ăn hàng tuần,
 hỗ trợ tiết kiệm thời gian, tránh lãng phí và đảm bảo cân bằng dinh dưỡng.
 
-### 🖼️Sơ đồ luồng
+## 🖼️Sơ đồ luồng
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f38827bb-55fc-4dae-96fc-91269e543ebc"
        alt="Shopping List Flow"
@@ -22,7 +22,7 @@ hỗ trợ tiết kiệm thời gian, tránh lãng phí và đảm bảo cân b�
 </p>
 
 
-### 🧩Mô tả luồng
+## 🧩Mô tả luồng
 **a. Đăng nhập / Bắt đầu**
 
 * Người dùng mở ứng dụng và đăng nhập.
