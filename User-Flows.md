@@ -99,18 +99,36 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
        width="800"
        style="border-radius:12px; display:block; margin:auto;"/>
   <br/>
-  <em style="color:#555;">Hình 2. User Flow – calorie calculator</em>
+  <em style="color:#555;">Hình 2. User Flow – Nutrition Tracking</em>
 </p>
 
 
 ## 🧩Mô tả luồng
-**a. Bắt đầu đăng nhập/đăng ký**
 
-* Người dùng mở ứng dụng và đăng nhập/đăng ký.
-* Nếu đã đăng nhập trước đó, hệ thống tự động chuyển đến màn hình chính (Home Screen).
+**a. Bắt đầu Đăng nhập và Điều hướng**
 
-**b. Điều hướng đến “Page profile”**
+* Người dùng bắt đầu bằng cách mở ứng dụng và tiến hành đăng nhập/đăng ký.
+* Sau khi hoàn tất, hệ thống sẽ chuyển đến màn hình chính (Home Screen).
 
-Từ trang chủ, người dùng chọn trang Profile.
+**b. Truy cập Tính năng Theo dõi Dinh dưỡng**
+
+* Từ màn hình chính (Home Screen), người dùng nhấn vào trang Profile.
+* Sau đó, người dùng truy cập tính năng “Theo dõi dinh dưỡng”.
+
+**c. Hiển thị thông tin tiêu thụ**
+* Hệ thống hiển thị danh sách các món ăn mà người dùng đã ăn trong ngày.
+
+**d. Chỉnh sửa Khẩu phần (Tùy chọn)** 
+* Hệ thống đặt câu hỏi nếu người dùng muốn chỉnh sửa khẩu phần ăn của từng món.
+* Nếu có (Yes): Người dùng điền số khẩu phần (servings) đã ăn để hệ thống tính toán dinh dưỡng.
+* Nếu không (No): Người dùng chọn xem kết quả dinh dưỡng theo ngày/tuần.
+
+**e. Lưu Lịch sử và Xem Kết quả**
+* Sau bước tính toán/xác nhận khẩu phần, hệ thống sẽ lưu lịch sử và cập nhật biểu đồ tuần.
+* Người dùng có thể xem kết quả theo dõi đã được tính toán.
+* Cuối cùng, hệ thống đánh giá và đưa ra các đề xuất về lượng calo và macro (Protein / Carb / Fat) phù hợp.
+
+**f. Kết thúc luồng**
+*Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất. (Việc tính macro theo ngày/tuần được thực hiện từ MealPlanItems nhân với thông tin dinh dưỡng của Recipe). Hệ thống cũng có khả năng flag (cảnh báo) nếu người dùng vượt mục tiêu (>115%) hoặc thiếu so với mục tiêu (<85%).
 
 
