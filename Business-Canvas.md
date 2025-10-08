@@ -1,5 +1,3 @@
-# Business-canvas
-
 ![business canvas](https://i.pinimg.com/736x/41/cf/2e/41cf2ec07dd768fe0daa1ff567eed7a1.jpg)
 
 ## Cấu trúc Business Canvas (9 Khối)
