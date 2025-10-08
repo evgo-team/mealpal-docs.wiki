@@ -1,4 +1,3 @@
-# User Flows
 Phần User Flows mô tả các luồng thao tác chính của người dùng trong ứng dụng MealPal, từ khi bắt đầu sử dụng cho đến khi hoàn thành các tác vụ quan trọng như lập kế hoạch bữa ăn, quản lý nguyên liệu, hoặc theo dõi dinh dưỡng.
 
 Mục tiêu của các user flows là giúp nhóm phát triển:
