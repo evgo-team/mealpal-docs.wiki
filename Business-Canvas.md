@@ -1,13 +1,4 @@
-
-
-<p align="center">
-  <img src="https://i.pinimg.com/736x/41/cf/2e/41cf2ec07dd768fe0daa1ff567eed7a1.jpg"
-       alt="Shopping List Flow"
-       width="800"
-       style="border-radius:12px; display:block; margin:auto;"/>
-  <br/>
-  <em style="color:#555;">Hình 1. Business canvas</em>
-</p>
+<img width="3406" height="1857" alt="Business-canvas" src="https://github.com/user-attachments/assets/562c98af-1542-4b3e-967b-4348f1afc78e" />
 
 ## Cấu trúc Business Canvas (9 Khối)
 
