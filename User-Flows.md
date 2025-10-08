@@ -23,9 +23,9 @@ hỗ trợ tiết kiệm thời gian, tránh lãng phí và đảm bảo cân b�
 
 
 ## 🧩Mô tả luồng
-**a. Đăng nhập / Bắt đầu**
+**a. Bắt đầu đăng nhập/đăng ký**
 
-* Người dùng mở ứng dụng và đăng nhập.
+* Người dùng mở ứng dụng và đăng nhập/đăng ký.
 * Nếu đã đăng nhập trước đó, hệ thống tự động chuyển đến màn hình chính (Home Screen).
 
 **b. Điều hướng đến “Meal Plan”**
@@ -36,8 +36,8 @@ Từ trang chủ, người dùng chọn trang Meal Plan để bắt đầu lập
 
 Người dùng có muốn tạo kế hoạch bữa ăn mới không?
 
-* ✅ Nếu có → Đến bước tiếp theo, người dùng điền thông tin cơ bản.
-* ❌ Nếu không → Hiển thị kế hoạch hiện tại và biểu đồ dinh dưỡng.
+* Nếu có → Đến bước tiếp theo, người dùng điền thông tin cơ bản.
+* Nếu không → Hiển thị kế hoạch hiện tại và biểu đồ dinh dưỡng.
 
 **d. Nhập thông tin cơ bản**
 
@@ -50,8 +50,8 @@ Người dùng điền:
 
 Người dùng có muốn hệ thống tự động gợi ý món ăn hay không?
 
-* ✅ Nếu có: Hệ thống tự động tạo kế hoạch cho bữa ăn dựa trên nguyên liệu còn lại, sở thích, khẩu phần, và tránh trùng món.
-* ❌ Nếu không: Người dùng tự chọn công thức (recipe) cho từng bữa.
+* Nếu có: Hệ thống tự động tạo kế hoạch cho bữa ăn dựa trên nguyên liệu còn lại, sở thích, khẩu phần, và tránh trùng món.
+* Nếu không: Người dùng tự chọn công thức (recipe) cho từng bữa.
 
 **f. Sinh kế hoạch bữa ăn hàng tuần**
 
