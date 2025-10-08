@@ -1,6 +1,6 @@
-# Tính năng cốt lõi của MVP MealPal
+# 1. Tính năng cốt lõi của MVP MealPal
 
-## 1. Quản lý công thức cá nhân & hệ thống
+## 1.1. Quản lý công thức cá nhân & hệ thống
 - Nền tảng của mọi chức năng khác: muốn lên thực đơn, theo dõi dinh dưỡng hay lập danh sách mua sắm thì phải có công thức trước.  
 - Người dùng cần nơi để lưu trữ công thức, đồng thời tiếp cận công thức do hệ thống cung cấp.  
 
@@ -16,7 +16,7 @@ Thông tin 3 yếu tố quan trọng nhất trong một công thức nấu ăn c
 
 Effort: Vừa → CRUD công thức, nhập thủ công, chèn link hoặc lưu công thức công khai trong app.  
 
-## 2. Lên kế hoạch món ăn theo ngày/tuần 
+## 1.2. Lên kế hoạch món ăn theo ngày/tuần 
 - Pain point số 1: “Hôm nay ăn gì?”  
 - Meal planning giúp:  
   - Giảm căng thẳng khi quyết định món ăn.  
@@ -36,7 +36,7 @@ Khó khăn:
 
 Effort: Vừa → cơ chế chọn món, thêm/sửa thủ công hoặc đề xuất món ăn, hiển thị theo lịch ngày/tuần.  
 
-## 3. Danh sách nguyên liệu cần mua
+## 1.3. Danh sách nguyên liệu cần mua
 - Điểm khác biệt lớn so với các app quốc tế.  
 - Người Việt thường đi chợ 2–3 lần/tuần.  
 
@@ -53,7 +53,7 @@ Khảo sát:
 
 Effort: Vừa → từ meal plan, lấy nguyên liệu, loại trừ cái có sẵn, gom thành danh sách.  
 
-## 4. Theo dõi năng lượng tiêu thụ trong ngày
+## 1.4. Theo dõi năng lượng tiêu thụ trong ngày
 - Người dùng muốn ăn uống lành mạnh, không chỉ “ăn no” mà còn biết lượng calo/năng lượng nạp vào.  
 - MealPal có thể:  
   - Cảnh báo khi vượt mức calo/ngày.  
@@ -87,7 +87,8 @@ quadrantChart
     "6. Quản lí thực phẩm": [0.6, 0.6]
 ```
 
-## Giải thích vị trí
+**Giải thích vị trí**
+
 - Quản lý công thức → Impact rất cao, Effort thấp → nền tảng, cần làm đầu tiên (MVP).  
 - Lên kế hoạch món ăn → Impact rất cao, Effort thấp -trung bình → quan trọng trong MVP.  
 - Nguyên liệu cần mua → Impact cao, Effort vừa thấp -trung bình → gắn liền meal planning, nên ưu tiên trong MVP.  
@@ -95,7 +96,7 @@ quadrantChart
 - Thực phẩm yêu thích → Impact trung bình, Effort trung bình → quan trọng trong release 1.  
 - Quản lí thực phẩm → Impact trung bình, Effort vừa phải → quan trọng trong release 1.
 
-# Kết luận cho MVP
+# 2. Kết luận cho MVP
 - 4 tính năng này giải quyết trực tiếp 4 pain point phổ biến nhất:  
   Ăn gì – Nấu sao – Mua gì – Dinh dưỡng thế nào.  
 - Đều có impact cao và effort vừa → triển khai được trong 2–3 tuần.  
