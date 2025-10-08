@@ -68,14 +68,14 @@ Người dùng có thể:
 
 **h. Lưu & Sinh Shopping List**
 
-Khi người dùng chọn Lưu kế hoạch (Save), hệ thống sẽ:
+Sau khi điều chỉnh bữa ăn xong, người dùng chọn Lưu kế hoạch (Save), hệ thống sẽ:
 * Lưu Meal Plan vào cơ sở dữ liệu.
 * Tự động tạo Shopping List tương ứng (đã tính theo khẩu phần).
 * Cho phép xác nhận đã mua hàng hoặc thêm nguyên liệu vào Pantry.
 
 **i. Xem biểu đồ dinh dưỡng**
 
-Hiển thị biểu đồ tổng hợp dinh dưỡng theo ngày / tuần, gồm:
+Hệ thống thị biểu đồ tổng hợp dinh dưỡng theo ngày / tuần, gồm:
 * Tổng calories.
 * Tỷ lệ Protein / Carb / Fat.
 * Cảnh báo vượt hoặc thiếu so với mục tiêu (over/under target).
