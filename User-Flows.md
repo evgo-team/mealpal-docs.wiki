@@ -129,6 +129,6 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 * Cuối cùng, hệ thống đánh giá và đưa ra các đề xuất về lượng calo và macro (Protein / Carb / Fat) phù hợp.
 
 **f. Kết thúc luồng**
-*Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất. (Việc tính macro theo ngày/tuần được thực hiện từ MealPlanItems nhân với thông tin dinh dưỡng của Recipe). Hệ thống cũng có khả năng flag (cảnh báo) nếu người dùng vượt mục tiêu (>115%) hoặc thiếu so với mục tiêu (<85%).
+* Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất.
 
 
