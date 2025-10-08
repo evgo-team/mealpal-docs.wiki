@@ -83,3 +83,49 @@ Hệ thống thị biểu đồ tổng hợp dinh dưỡng theo ngày / tuần, 
 **k. Kết thúc luồng**
 
 Meal Plan được lưu thành công → người dùng có thể xem lại hoặc chỉnh sửa bất kỳ lúc nào.
+
+# 2. User Flow: Tính calo theo ngày / tuần
+
+## 🎯Mục tiêu
+Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đạt được mục tiêu calo và macro đã đặt ra.
+
+## 🖼️Sơ đồ luồng
+<p align="center">
+  <img src="https://i.pinimg.com/736x/f3/65/6b/f3656be14f986970a95e41859b7b7f50.jpg"
+       alt="calorie calculator Flow"
+       width="800"
+       style="border-radius:12px; display:block; margin:auto;"/>
+  <br/>
+  <em style="color:#555;">Hình 2. User Flow – Calorie Calculator</em>
+</p>
+
+## 🧩Mô tả luồng
+
+**Tiền đề: Thiết lập mục tiêu và kế hoạch**
+
+1. **User Action**: Người dùng cần đăng nhập và cập nhật **Hồ sơ** để thiết lập các thông số quan trọng như mục tiêu **Calo** và các tùy chọn cá nhân.  
+   **System Response**: Hệ thống lưu trữ mục tiêu calo này (ví dụ: `2000 kcal/ngày`) để sử dụng làm cơ sở so sánh.
+
+2. **User Action**: Người dùng tạo một **Kế hoạch bữa ăn hàng tuần**, chọn các công thức cụ thể cho các bữa ăn (ví dụ: sáng, trưa, tối).  
+   **System Response**: Hệ thống ghi nhận **Kế hoạch bữa ăn**, trong đó **Calo** mặc định thường được chia theo tỷ lệ `30% / 40% / 30%` (bữa sáng / bữa trưa / bữa tối).
+
+---
+
+**Luồng tính toán và hiển thị**
+
+3. **User Action**: Người dùng truy cập màn hình hoặc tab **Theo dõi dinh dưỡng** (*Nutrition Tracking*).  
+   **System Response**: Hệ thống **Backend (BE)** tính toán tổng hợp dinh dưỡng cho khoảng thời gian yêu cầu (ngày hoặc tuần).
+
+4. **System Response**: **BE** thực hiện phép tính cốt lõi:  
+   - Tính tổng **Macro** (*Protein, Carb, Fat*) và **Calo** bằng cách nhân các mục trong **Meal Plan (MealPlanItems)** với dữ liệu dinh dưỡng của từng **Recipe.nutrition**.  
+   - Kết quả được tổng hợp theo **ngày** và **tuần**.
+
+5. **System Response**: Sau khi tính toán tổng **Calo** theo ngày/tuần, **BE** so sánh tổng số này với **mục tiêu Calo** đã được thiết lập.
+
+6. **System Response (Cảnh báo)**: Hệ thống áp dụng **Quy tắc kinh doanh** để kiểm tra độ lệch so với mục tiêu:  
+   - Nếu tổng **Calo** vượt quá **115%** mục tiêu → gắn cờ `flag over_target`  
+   - Nếu tổng **Calo** thấp hơn **85%** mục tiêu → gắn cờ `flag under_target`
+
+7. **System Response (Render Output)**: **Frontend (FE)** nhận dữ liệu đã được tính toán, bao gồm cả các cờ cảnh báo.  
+   - **FE** hiển thị kết quả dưới dạng **biểu đồ** hoặc **bảng**, cho phép người dùng trực quan theo dõi liệu họ đã đạt được mục tiêu **Calo/Macro** của mình hay chưa.
+
