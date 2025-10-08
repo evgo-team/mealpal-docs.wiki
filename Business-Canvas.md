@@ -1,4 +1,11 @@
-<img width="3406" height="1857" alt="Business-canvas" src="https://github.com/user-attachments/assets/562c98af-1542-4b3e-967b-4348f1afc78e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/562c98af-1542-4b3e-967b-4348f1afc78e"
+       alt="Shopping List Flow"
+       width="100%"
+       style="border-radius:12px; display:block; margin:auto;"/>
+  <br/>
+  <em style="color:#555;">Hình 1. User Flow – calorie calculator</em>
+</p>
 
 ## Cấu trúc Business Canvas (9 Khối)
 
