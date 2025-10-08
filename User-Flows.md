@@ -12,8 +12,9 @@ Giúp người dùng tạo, xem và quản lý kế hoạch bữa ăn hàng tu�
 hỗ trợ tiết kiệm thời gian, tránh lãng phí và đảm bảo cân bằng dinh dưỡng.
 
 ## 🖼️Sơ đồ luồng
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f38827bb-55fc-4dae-96fc-91269e543ebc"
+  <img src="https://github.com/user-attachments/assets/fc9127c3-61a3-4697-a5ea-ba113cffaf3d"
        alt="Shopping List Flow"
        width="800"
        style="border-radius:12px; display:block; margin:auto;"/>
