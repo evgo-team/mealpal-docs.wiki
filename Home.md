@@ -1,21 +1,26 @@
-# MealPal Wiki
+# 🍽️ MealPal — Ứng dụng Lập Kế Hoạch Bữa Ăn Thông Minh
 
-Chào mừng đến với wiki của dự án MealPal!  
-Wiki này lưu trữ toàn bộ thông tin về nghiên cứu, thiết kế và kế hoạch phát triển của nhóm.
+Slogan: “Plan smart, eat better.”
+MealPal giúp người dùng lên kế hoạch bữa ăn, tự động tạo shopping list, theo dõi dinh dưỡng, và quản lý nguyên liệu một cách dễ dàng — tất cả trong một ứng dụng duy nhất.
 
-## 📌Mục lục
-- [Project Overview](./Project-Overview)
-- [Market Research](./Market-Research)
-- [Business Canvas](./Business-Canvas)
-- [MVP Features](./MVP-Features)
-- [User Flows](./User-Flows)
+## 📘 Giới thiệu Dự án
 
-## 🍽️ Project Name  
-MEALPAL
+MealPal là ứng dụng di động hỗ trợ người dùng lập kế hoạch bữa ăn cá nhân hóa, tối ưu nguyên liệu sẵn có, và theo dõi dinh dưỡng hàng ngày/tuần.
+Ứng dụng hướng tới việc giảm thời gian chuẩn bị, tránh lãng phí thực phẩm, và xây dựng thói quen ăn uống lành mạnh.
 
-## 🌟 Slogan  
-Eat smart. Plan better. Live healthier.
+## 🎯 Mục tiêu
 
-## 🎯Mục tiêu
-MealPal hướng tới việc giúp người dùng lập kế hoạch ăn uống cá nhân hoá, tự động sinh danh sách mua sắm, tìm công thức dựa trên nguyên liệu có sẵn và theo dõi dinh dưỡng (macro, calo).
-Ứng dụng nhằm mang lại trải nghiệm đơn giản, tiết kiệm thời gian và hỗ trợ người dùng duy trì chế độ ăn uống cân bằng.
+Giải quyết nỗi “mệt mỏi vì không biết ăn gì hôm nay”.
+
+Giúp người dùng quản lý nguyên liệu hiệu quả, hạn chế lãng phí.
+
+Theo dõi calo và macro (protein, carb, fat) một cách trực quan.
+
+Tích hợp trải nghiệm toàn diện: Meal Planning → Shopping → Cooking → Tracking.
+
+## 🔍 Mục lục
+* [Project Overview](https://github.com/evgo-team/mealpal-docs/wiki/Home/Project-Overview)
+* [Market Research](https://github.com/evgo-team/mealpal-docs/wiki/Home/Market-Research)
+* [Business Canvas](https://github.com/evgo-team/mealpal-docs/wiki/Home/Business-Canvas)
+* [MVP Features](https://github.com/evgo-team/mealpal-docs/wiki/Home/MVP-Features)
+* [User Flows](https://github.com/evgo-team/mealpal-docs/wiki/Home/User-Flows)
