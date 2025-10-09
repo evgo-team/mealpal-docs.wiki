@@ -19,8 +19,8 @@ Theo dõi calo và macro (protein, carb, fat) một cách trực quan.
 Tích hợp trải nghiệm toàn diện: Meal Planning → Shopping → Cooking → Tracking.
 
 ## 🔍 Mục lục
-* [Project Overview](https://github.com/evgo-team/mealpal-docs/wiki/Home/Project-Overview)
-* [Market Research](https://github.com/evgo-team/mealpal-docs/wiki/Home/Market-Research)
-* [Business Canvas](https://github.com/evgo-team/mealpal-docs/wiki/Home/Business-Canvas)
-* [MVP Features](https://github.com/evgo-team/mealpal-docs/wiki/Home/MVP-Features)
-* [User Flows](https://github.com/evgo-team/mealpal-docs/wiki/Home/User-Flows)
+* [Project Overview](https://github.com/evgo-team/mealpal-docs/wiki/Home/01-Project-Overview)
+* [Market Research](https://github.com/evgo-team/mealpal-docs/wiki/Home/02-Market-Research)
+* [Business Canvas](https://github.com/evgo-team/mealpal-docs/wiki/Home/03-Business-Canvas)
+* [MVP Features](https://github.com/evgo-team/mealpal-docs/wiki/Home/04-MVP-Features)
+* [User Flows](https://github.com/evgo-team/mealpal-docs/wiki/Home/05-User-Flows)
