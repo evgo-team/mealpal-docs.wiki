@@ -122,13 +122,15 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 * Nếu có (Yes): Người dùng điền số khẩu phần (servings) đã ăn để hệ thống tính toán dinh dưỡng.
 * Nếu không (No): Người dùng chọn xem kết quả dinh dưỡng theo ngày/tuần.
 
-**e. Lưu Lịch sử và Xem Kết quả**
+**e. Lưu Lịch sử và cập nhật biểu đồ**
 
 * Sau bước tính toán/xác nhận khẩu phần, hệ thống sẽ lưu lịch sử và cập nhật biểu đồ tuần.
+
+**f. Xem kết quả**
 * Người dùng có thể xem kết quả theo dõi đã được tính toán.
 * Cuối cùng, hệ thống đánh giá và đưa ra các đề xuất về lượng calo và macro (Protein / Carb / Fat) phù hợp.
 
-**f. Kết thúc luồng**
+**g. Kết thúc luồng**
 
 Luồng kết thúc sau khi kết quả theo dõi được đánh giá và đề xuất.
 
