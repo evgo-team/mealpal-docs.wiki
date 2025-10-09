@@ -1,6 +1,5 @@
 # 🍽️ MealPal — Ứng dụng Lập Kế Hoạch Bữa Ăn Thông Minh
 
-Slogan: “Eat smart. Plan better. Live healthier.”
 MealPal giúp người dùng lên kế hoạch bữa ăn, tự động tạo shopping list, theo dõi dinh dưỡng, và quản lý nguyên liệu một cách dễ dàng — tất cả trong một ứng dụng duy nhất.
 
 ## 📘 Giới thiệu Dự án
