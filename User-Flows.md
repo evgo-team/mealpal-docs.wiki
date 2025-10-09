@@ -124,10 +124,10 @@ Giúp người dùng theo dõi dinh dưỡng và đảm bảo người dùng đ�
 
 **e. Lưu Lịch sử và cập nhật biểu đồ**
 
-* Sau bước tính toán/xác nhận khẩu phần, hệ thống sẽ lưu lịch sử và cập nhật biểu đồ tuần.
+* Sau bước tính toán/xác nhận khẩu phần, hệ thống sẽ lưu lịch sử và cập nhật biểu đồ ngày/tuần.
 
-**f. Xem kết quả**
-* Người dùng có thể xem kết quả theo dõi đã được tính toán.
+**f. Chọn phạm vi thời gian và xem kết quả**
+* Người dùng có thể xem kết quả theo dõi đã được tính toán theo ngày hoặc tuần.
 * Cuối cùng, hệ thống đánh giá và đưa ra các đề xuất về lượng calo và macro (Protein / Carb / Fat) phù hợp.
 
 **g. Kết thúc luồng**
