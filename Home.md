@@ -20,7 +20,7 @@ Tích hợp trải nghiệm toàn diện: Meal Planning → Shopping → Cooking
 
 ## 🔍 Mục lục
 * [I. Project Overview](https://github.com/evgo-team/mealpal-docs/wiki/I.-Project-Overview)
-* [II. Market Research](https://github.com/evgo-team/mealpal-docs/wiki/Home/II.-Market-Research)
-* [III. Business Canvas](https://github.com/evgo-team/mealpal-docs/wiki/Home/III.-Business-Canvas)
-* [IV. MVP Features](https://github.com/evgo-team/mealpal-docs/wiki/Home/IV.-MVP-Features)
-* [V. User Flows](https://github.com/evgo-team/mealpal-docs/wiki/Home/V.-User-Flows)
+* [II. Market Research](https://github.com/evgo-team/mealpal-docs/wiki/II.-Market-Research)
+* [III. Business Canvas](https://github.com/evgo-team/mealpal-docs/wiki/III.-Business-Canvas)
+* [IV. MVP Features](https://github.com/evgo-team/mealpal-docs/wiki/IV.-MVP-Features)
+* [V. User Flows](https://github.com/evgo-team/mealpal-docs/wiki/V.-User-Flows)
