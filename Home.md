@@ -15,7 +15,7 @@ Giúp người dùng quản lý nguyên liệu hiệu quả, hạn chế lãng p
 
 Theo dõi calo và macro (protein, carb, fat) một cách trực quan.
 
-Tích hợp trải nghiệm toàn diện: Meal Planning → Shopping → Cooking → Tracking.
+Tích hợp trải nghiệm toàn diện: Meal Planning → Shopping → Cooking → Nutrition → Pantry Management.
 
 ## 🔍 Mục lục
 * [I. Project Overview](https://github.com/evgo-team/mealpal-docs/wiki/I.-Project-Overview)
